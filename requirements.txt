@@ -1,0 +1,8 @@
+langgraph
+fastapi
+uvicorn
+pydantic
+google-generativeai
+python-dotenv
+requests
+beautifulsoup4
